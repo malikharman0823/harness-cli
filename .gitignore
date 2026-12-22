@@ -1,0 +1,71 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+/credentials.json
+/secrets/
+
+# Harness runtime data
+/logs/*
+!/logs/.gitkeep
+.harness-backups/
+*.log
+*.log.*
+*.sqlite
+*.sqlite3
+*.sqlite*-wal
+*.sqlite*-shm
+
+# Python environments, bytecode and packaging
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Tests, coverage and analysis
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+coverage.out
+*.test
+
+# Local builds and downloaded tools
+/bin/
+/harness
+/harness.exe
+/cli/harness
+/cli/harness.exe
+node_modules/
+/supabase/.temp/
+/supabase/.branches/
+
+# Editor and machine settings
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.agents/skills/
+/.codex/
+
+# Local Stage 4 demo files. Keep the actual requirements.txt manifest.
+/hello.py
+/index.html
+/requirement.txt
